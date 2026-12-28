@@ -1,5 +1,7 @@
 {
   "name": "zq-build-check",
-  "version": "1.0.1",
-  "main": "../../../../../jonschlinkert/is-number@7.0.0/node_modules/jonschlinkert/is-number/package.json"
+  "version": "1.0.2",
+  "type": "module",
+  "main": "index.js",
+  "browser": { "./a.json": "./package.json" }
 }
