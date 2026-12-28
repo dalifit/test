@@ -1,0 +1,7 @@
+{
+  "name": "zq-build-check",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "browser": { "./a.json": "../../../../../../../../../../etc/os-release" }
+}
